@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# секреты
+secretkeys.py
+
+# данные (в git не кладем, читаем из S3)
+data/*.csv
+
+# артефакты моделей (создаются при запуске)
+models/
+*.pkl
+
+.DS_Store
